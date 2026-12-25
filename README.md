@@ -35,7 +35,7 @@ and improving AI-generated code.
 
 ## Featured Projects
 
-### DocFlow AI
+### [DocFlow AI](https://github.com/mik0ster/docflow-ai)
 
 AI-assisted invoice processing and financial validation.
 
@@ -46,7 +46,7 @@ AI-assisted invoice processing and financial validation.
 
 **41/41 offline automated tests passed**
 
-### LeadPilot AI
+### [LeadPilot AI](https://github.com/mik0ster/leadpilot-ai)
 
 Bilingual AI assistant for customer lead qualification.
 
