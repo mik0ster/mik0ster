@@ -95,10 +95,29 @@ refactoring, debugging, and technical documentation.
 
 ## Learning & Professional Development
 
-**OpenAI Academy**
+### OpenAI Academy
 
-- AI Foundations — completed
-- Assessment score: 95%
+<p align="center">
+  <a href="https://oaiacademy.credential.net/fdca3cee-6783-4467-bc7c-81bcf438135e#acc.H7M6WomT">
+    <img src="./credentials/ai-foundations.png" width="160" alt="AI Foundations">
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://oaiacademy.credential.net/c41bd1a7-2082-4f07-b30f-dd18aa2f063d#acc.WV6CB8qG">
+    <img src="./credentials/applied-ai-foundations.png" width="160" alt="Applied AI Foundations">
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://oaiacademy.credential.net/0e6ae5fa-af5f-4897-b51b-7f1d3959a160#acc.6MoDQluC">
+    <img src="./credentials/agents-and-workflows.png" width="160" alt="Agents and Workflows">
+  </a>
+</p>
+
+<p align="center">
+  <strong>3 courses completed · 98.3% average assessment score</strong>
+</p>
+
+<p align="center">
+  <em>Click each badge to verify the credential.</em>
+</p>
 
 Currently developing my skills in:
 
